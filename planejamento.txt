@@ -1,0 +1,11 @@
+API de Lista de Contatos
+
+- Criar um novo contato
+- Listar os contatos 
+- Excluir um contato 
+
+ROTAS
+
+- POST /contato { name: "João" }
+- GET /contatos 
+- DELETE /contato?name=João
